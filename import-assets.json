@@ -1,0 +1,325 @@
+{
+  "source": "https://jinsa-bai-portfolio-2026.bjsss400.chatgpt.site",
+  "assets": [
+    {
+      "path": "assets/chippendale/cover.webp",
+      "sha256": "f6921d74db95c6b4812789a9050e665a03ea817cd0364c5f8fa4dc0baa253dba",
+      "bytes": 102920
+    },
+    {
+      "path": "assets/chippendale/page-01.webp",
+      "sha256": "c8f65bd378d0dfce7202a48277f8abcc04e902f2016188d16fd4cb0bc2eac2db",
+      "bytes": 450142
+    },
+    {
+      "path": "assets/chippendale/page-02.webp",
+      "sha256": "51aae91a7f34ef748f0f5f0a54cc7cb50b6e218a17fab311c6b74e1e15948bb6",
+      "bytes": 557256
+    },
+    {
+      "path": "assets/chippendale/page-03.webp",
+      "sha256": "5c1539ba5d7e3f282613ae124cdc6eb3dc45a0ed7b2b4166361230ad6baec8db",
+      "bytes": 587112
+    },
+    {
+      "path": "assets/chippendale/page-04.webp",
+      "sha256": "37f1230c6d5823059d6f1930268d0fcb32ccb7adb45d40e3c6493c8cae404dde",
+      "bytes": 500846
+    },
+    {
+      "path": "assets/chippendale/page-05.webp",
+      "sha256": "fd139e32ff24101335093b92656eb39838941d11ed7e22755f25b2c6749772a2",
+      "bytes": 291696
+    },
+    {
+      "path": "assets/chippendale/page-06.webp",
+      "sha256": "56f53a6614525b7c38dffce92c0642c8b9730691eb24944db595f523516ff598",
+      "bytes": 307340
+    },
+    {
+      "path": "assets/chippendale/page-07.webp",
+      "sha256": "adac611cf8074333e1d6565cb302c82ad81d853dd3afb52f964bed39bdd9c60c",
+      "bytes": 557240
+    },
+    {
+      "path": "assets/chippendale/page-08.webp",
+      "sha256": "5afa5f2e560a6751535913b303d48b28d6a870e6963c404e5369f1a5509a6931",
+      "bytes": 587028
+    },
+    {
+      "path": "assets/chippendale/page-09.webp",
+      "sha256": "42d26f328edee168bc100ca46d55df098852b7b20edfc05d35d04b8921f2fca5",
+      "bytes": 727220
+    },
+    {
+      "path": "assets/chippendale/page-10.webp",
+      "sha256": "a617ccc30a91a1ba9b8685e93901f1bb4e41d26edfa2389bbdf6664d66e42ca2",
+      "bytes": 647120
+    },
+    {
+      "path": "assets/chippendale/page-11.webp",
+      "sha256": "dcd6527a10e3e31454679b834eaed6163ca83155a9d5ca163ac7a1027b5bc3d4",
+      "bytes": 748326
+    },
+    {
+      "path": "assets/chippendale/page-12.webp",
+      "sha256": "2b4a7385d3ee9ecb4a1c8771b7a87cdfa645de0ec873dbdb00c77392f1a22a1b",
+      "bytes": 585896
+    },
+    {
+      "path": "assets/chippendale/page-13.webp",
+      "sha256": "64affa8d5df81dd8e33126ee434a9bebd2ad3e584a69060c6d64ca4e0f20322a",
+      "bytes": 594380
+    },
+    {
+      "path": "assets/chippendale/page-14.webp",
+      "sha256": "22754c2e07dd40e42a2eee46fc98cbe97ed96e6c6a5c802ff336ce1b5ef397f8",
+      "bytes": 601196
+    },
+    {
+      "path": "assets/chippendale/page-15.webp",
+      "sha256": "70e3d5002bbb46e2237f905b8eb633434c6c9863293949b16b016867585aa871",
+      "bytes": 669380
+    },
+    {
+      "path": "assets/chippendale/page-16.webp",
+      "sha256": "472281855460b08c3381a3ae9508f165320e912e0a95aa5a15a1b69fc1d4a9f5",
+      "bytes": 390456
+    },
+    {
+      "path": "assets/chippendale/page-17.webp",
+      "sha256": "7ddcbb861fbcba174b2abc761c2b3cdc497d7d47254b297f50a3197056c7a50b",
+      "bytes": 56356
+    },
+    {
+      "path": "assets/chippendale/page-18.webp",
+      "sha256": "c008a4fb5094934828fa9199f361a43afa14ac3b6bbdc99704c7c99ca3b56f4e",
+      "bytes": 123654
+    },
+    {
+      "path": "assets/chippendale/page-19.webp",
+      "sha256": "8ee81a55017b7c768eb81485efb3b26b3ab345fadb2fd52908196cdb74cf08bc",
+      "bytes": 282542
+    },
+    {
+      "path": "assets/chippendale/page-20.webp",
+      "sha256": "246b75cb9e517dfdcf89e1a093091614ca53c1012dd8960abb42a52f0e4246ab",
+      "bytes": 265778
+    },
+    {
+      "path": "assets/chippendale/page-21.webp",
+      "sha256": "d68ba26a925ada1308d5649c51e15be47138ef247bdf448eebddec61256c4168",
+      "bytes": 312336
+    },
+    {
+      "path": "assets/chippendale/page-22.webp",
+      "sha256": "92fafa27272698ca2ad31068903454c10be056d771812303d311b7418f6d125f",
+      "bytes": 292440
+    },
+    {
+      "path": "assets/chippendale/page-23.webp",
+      "sha256": "2e495dd7da1167ae3dda9ae439abe0c7f58f14465014d5d2181d1faa46246c54",
+      "bytes": 324360
+    },
+    {
+      "path": "assets/chippendale/page-24.webp",
+      "sha256": "69e28c068966fd5ceb49026ea4871bb51d178ddcbe56b800965fd549edc6b0be",
+      "bytes": 218188
+    },
+    {
+      "path": "assets/chippendale/page-25.webp",
+      "sha256": "847dbd186e99b728d88323efa1a504eb2fcb18791238d8f566e0df2aa8895aed",
+      "bytes": 338698
+    },
+    {
+      "path": "assets/chippendale/page-26.webp",
+      "sha256": "b1f0c4f17d86e53e7aad42651a590e0e270988062e0f0d0319fefea259e4f721",
+      "bytes": 343294
+    },
+    {
+      "path": "assets/chippendale/page-27.webp",
+      "sha256": "0df77b7b890b3b8822506a048dd141e2b6b327f5855576c6768a1697bfcae63b",
+      "bytes": 263354
+    },
+    {
+      "path": "assets/chippendale/page-28.webp",
+      "sha256": "34b6b036c2d23379d2924a663a47a9a71d5aaef23c17ac3432fed9b6571b7477",
+      "bytes": 340958
+    },
+    {
+      "path": "assets/chippendale/page-29.webp",
+      "sha256": "db2cc2747f76bf71904a1173472929b4d26bf71c05cbf11e58f1c75b750c5830",
+      "bytes": 374796
+    },
+    {
+      "path": "assets/chippendale/page-30.webp",
+      "sha256": "d266214387f68cbcb1ff0947b513c09eba28776c5c3b9929af16291630304483",
+      "bytes": 305430
+    },
+    {
+      "path": "assets/chippendale/page-31.webp",
+      "sha256": "19d2c657c4bf175924487406dfe65d31b7c0c7636515d4594fee833170bf5f98",
+      "bytes": 360838
+    },
+    {
+      "path": "assets/chippendale/page-32.webp",
+      "sha256": "685e23d75b81879772e9f54282db534facd1ddf050daa2ab45ffec6be01cf6fb",
+      "bytes": 332526
+    },
+    {
+      "path": "assets/chippendale/page-33.webp",
+      "sha256": "375a839a2d76bdf46b7103891c32307acd403b335810f6411dabfe43dbba0825",
+      "bytes": 407174
+    },
+    {
+      "path": "assets/chippendale/page-34.webp",
+      "sha256": "38e782a29814db16c4f65b19ae1414258841a9209c8dced1f8e462344cb8e3e2",
+      "bytes": 225156
+    },
+    {
+      "path": "assets/fignal/cover.webp",
+      "sha256": "f98c08d73ab586661210c5f044c9b964f18fb0191ab34569791865b00e995c42",
+      "bytes": 20700
+    },
+    {
+      "path": "assets/fignal/page-01.webp",
+      "sha256": "b05b48daf45af84257ecfba657b6b99ad7d94f2b5428cd1bb2a8d18cb6ba9f55",
+      "bytes": 53782
+    },
+    {
+      "path": "assets/fignal/page-02.webp",
+      "sha256": "6979111a73b26eb4b2228374b818c5067fea91f3f5c04cd89e12189b5a2ea9ba",
+      "bytes": 229848
+    },
+    {
+      "path": "assets/fignal/page-03.webp",
+      "sha256": "c1e93c3e945e8625d30cfd68e7e5a2e7672245ab9c56bfa1145ad59bbe2c8fae",
+      "bytes": 211740
+    },
+    {
+      "path": "assets/fignal/page-04.webp",
+      "sha256": "3b7a341e63c577c9fa9086f09fe8029d7ee79a83e258ba6f5148e6247dc86392",
+      "bytes": 254780
+    },
+    {
+      "path": "assets/fignal/page-05.webp",
+      "sha256": "1567a4c61d0f129c6e5d3793cb2d3191f8dce88a7aa5c0fd1709d0f07ebda43c",
+      "bytes": 246670
+    },
+    {
+      "path": "assets/fignal/page-06.webp",
+      "sha256": "eb19b6b61c12ebd749dcc91924a8909a721a8a4d5380b16ad3b1c5b0cdc49d57",
+      "bytes": 242086
+    },
+    {
+      "path": "assets/fignal/page-07.webp",
+      "sha256": "b63108cf230885919bdb397f654c7e9a7e745c98c93b734ad934703ca1df8fae",
+      "bytes": 234860
+    },
+    {
+      "path": "assets/fignal/page-08.webp",
+      "sha256": "c9b09bb38851f0b8a776c8647c4793b2053d9904772a9774ca67584f44415c4e",
+      "bytes": 286786
+    },
+    {
+      "path": "assets/fignal/page-09.webp",
+      "sha256": "36a51b3d61a5245e2217b0ba85ae8ae891e7117dea5b71a1dd452bf4790b8f5d",
+      "bytes": 397768
+    },
+    {
+      "path": "assets/fignal/page-10.webp",
+      "sha256": "79b9c77c502fd4a16f397ebdfb029e867b71ddffe36f46aa1d9a0df0e59b228c",
+      "bytes": 333926
+    },
+    {
+      "path": "assets/fignal/page-11.webp",
+      "sha256": "1ed4c0f873656a5c1f2c3650c46ac7aa4cb484951e984b7c6e51021f78cd6872",
+      "bytes": 320648
+    },
+    {
+      "path": "assets/fignal/page-12.webp",
+      "sha256": "0d41b9151f3ad23244a7f155f13831deb91e5d2cea4567119aa73454330896bd",
+      "bytes": 383862
+    },
+    {
+      "path": "assets/fignal/page-13.webp",
+      "sha256": "f64a18cb29e8110a447267dfd99843560ab0a59969711508c2217e01a5070e0f",
+      "bytes": 301942
+    },
+    {
+      "path": "assets/fignal/page-14.webp",
+      "sha256": "19d3bc46b2e880e781986b42da41cadf3dcac01b207fb6d71b371fd9d535cb10",
+      "bytes": 193808
+    },
+    {
+      "path": "assets/fignal/page-15.webp",
+      "sha256": "efb707333c830953fa4ce07bf2b50752df2e50e09469f472e70345a53774f1c0",
+      "bytes": 216300
+    },
+    {
+      "path": "assets/fignal/page-16.webp",
+      "sha256": "0074e738921c6b3bdf03aeab784296e56ee69fb23085de674c7e49a2ee889641",
+      "bytes": 171508
+    },
+    {
+      "path": "assets/fignal/page-17.webp",
+      "sha256": "f81e5f1fa65bbe266c7d87ef3fe4a3667e51a17ced4d50513fb15ba74f73645d",
+      "bytes": 427580
+    },
+    {
+      "path": "assets/fignal/page-18.webp",
+      "sha256": "5f97999844cf47c20a68ea7683f15b1ac978128585fc8eb5d40472aa4077b351",
+      "bytes": 310492
+    },
+    {
+      "path": "assets/fignal/page-19.webp",
+      "sha256": "2222a2a155224d758bf8e8ac1ec9f1045351e476b48c2ee0ce9d80da19bd31eb",
+      "bytes": 165808
+    },
+    {
+      "path": "assets/fignal/page-20.webp",
+      "sha256": "89456725ef354562c3e269de1bc17f08138364c1d132c9585a51bac54b06ce05",
+      "bytes": 368054
+    },
+    {
+      "path": "assets/fignal/page-21.webp",
+      "sha256": "4ac5da7f1efc6b49e51a91f508e32841f9c99154b991cd9c46f53cc75701747f",
+      "bytes": 288834
+    },
+    {
+      "path": "assets/fignal/page-22.webp",
+      "sha256": "77462e034dee63d6658d503b066c57aef8255c3a649e1f7960a7f9c1d0bd10cb",
+      "bytes": 295048
+    },
+    {
+      "path": "assets/fignal/page-23.webp",
+      "sha256": "8156aafa0da6cc3ab3ecf7bf026ee778d4ca2c37ecdcc7a0d1feec7ea14e457a",
+      "bytes": 304510
+    },
+    {
+      "path": "assets/the-endless-spiral/cover.webp",
+      "sha256": "e3f28ff931bc0cca8f8bb9c51032f9b78e3927265f37a7bed5254fc0770823d7",
+      "bytes": 88666
+    },
+    {
+      "path": "assets/the-endless-spiral/page-01.webp",
+      "sha256": "58c89b86cb449a296e99b213ba5b56b46331e6ffc54bb07535f23c5790880a79",
+      "bytes": 1695478
+    },
+    {
+      "path": "pdfs/chippendale.pdf",
+      "sha256": "2402096791145a95387dcee9ffd1472dda2206ba099bd2bec00b5bc9d7610ec0",
+      "bytes": 21428645
+    },
+    {
+      "path": "pdfs/fignal.pdf",
+      "sha256": "e99dd34483820b9b1e1bc28b34b3c66cb48df1e27d6a8dff76059a3261e475aa",
+      "bytes": 17344333
+    },
+    {
+      "path": "pdfs/the-endless-spiral.pdf",
+      "sha256": "e0797c0037bcf82c33f14b9eeab11af1a2ae60bb93df013e469cc40b542c0178",
+      "bytes": 20115975
+    }
+  ]
+}

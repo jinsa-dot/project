@@ -1,0 +1,26 @@
+name: Import portfolio assets
+on:
+  push:
+    branches: [main]
+    paths:
+      - import-assets.json
+      - scripts/import_assets.py
+      - .github/workflows/import-assets.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Import and verify portfolio images and PDFs
+        run: python3 scripts/import_assets.py
+      - name: Save verified assets in the repository
+        run: |
+          git add assets pdfs
+          if ! git diff --cached --quiet; then
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Import verified portfolio images and PDFs"
+            git push origin HEAD:main
+          fi
