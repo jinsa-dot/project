@@ -34,6 +34,8 @@
 .work[data-project="chippendale"]{--card-accent:#506e26;--card-surface:#e3edcf;--card-border:#bfd29c}
 .work[data-project="fignal"]{--card-accent:#287438;--card-surface:#ffe0b5;--card-border:#e5b269}
 .work[data-project="the-endless-spiral"]{--card-accent:#745a25;--card-surface:#eee1bf;--card-border:#c9b47e}
+.work[data-project="city-in-my-back"]{--card-accent:#2b2a27;--card-surface:#e6e3dc;--card-border:#b9b4a8}
+.work[data-project="city-in-my-back"] .work-visual{background:#000}
 .work[data-project] h2{color:var(--card-accent)}
 .work[data-project] .work-visual{border-color:var(--card-border)}
 .work[data-project] .arrow{color:var(--card-accent);background:var(--card-surface);border-color:var(--card-border)}
@@ -46,3 +48,8 @@
 @media(min-width:1700px){.document{max-width:1520px}}
 @media(max-width:760px){.site-header{height:65px;padding-inline:6vw}.brand span{display:none}.home{padding:45px 6vw 60px}.works{grid-template-columns:1fr;gap:35px;margin-top:40px}.work-visual{height:auto;aspect-ratio:1.42}.work h2{font-size:24px}.reader-hero{display:block;padding:27px 5vw 23px}.reader-hero .actions{margin-top:21px}.reader-hero h1{font-size:36px}.reader-toolbar{padding:10px 4vw}.toolbar-note{max-width:130px;line-height:1.5;text-align:right}.document{width:96%;gap:23px;margin-top:17px}.action{padding:10px 12px;font-size:11px}.page-control{gap:6px}.page-control label{display:none}.site-footer{padding:23px 6vw}.site-footer span:last-child{text-align:right}.zoom-dialog{width:100vw;height:100dvh;border-radius:0}.zoom-bar{padding:10px 12px}.zoom-label{max-width:110px;font-size:11px}.zoom-tools{gap:7px}.zoom-tools label{display:none}.zoom-tools input{width:85px}.zoom-scroll{padding:10px}.reader-end{margin-bottom:35px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.work-visual img{transition:none}}
+
+/* Chinese summaries for recruiters in China */
+.work-description.cn{margin-top:8px;font-size:13px}
+.intro.cn{margin-top:10px;font-size:15px;color:var(--accent-ink)}
+.reader-hero p.cn{margin-top:6px;max-width:52em}
